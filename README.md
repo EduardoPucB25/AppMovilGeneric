@@ -1,0 +1,2 @@
+# AppMovilGeneric
+Aplicación móvil reutilizable
